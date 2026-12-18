@@ -1,0 +1,26 @@
+# BabaPic
+
+**Batch image compression, conversion, and resizing for Mac.**
+
+[Official website](https://www.babapic.cc/) · [Download for Mac (.dmg)](https://www.babapic.cc/downloads/BabaPic.dmg) · [简体中文](README.zh-CN.md)
+
+BabaPic is a native macOS app for preparing photos, website images, and product shots in batches. Drop in a set of images to compress, convert, resize, and rename them in one pass. Processing runs on your Mac and works offline.
+
+![BabaPic's batch processing window with Finder beside it](screenshots/batch-processing.jpg)
+
+## Features
+
+- **Batch processing** — Set compression quality, resize images, rename files with templates, and choose whether to keep EXIF metadata.
+- **Format conversion** — Convert iPhone HEIC photos to JPEG or PNG, or export images as WebP or AVIF for the web. BabaPic can also rasterize SVGs and compress PDFs.
+- **Reusable export presets** — Save format, dimensions, quality, and file naming. With Pro, generate several formats and sizes from the same source image in one run.
+- **Quick workflows** — Use the menu bar window or clipboard compression for quick jobs. Pro can also watch folders and process new images automatically.
+
+![Export presets for generating WebP images at multiple widths](screenshots/export-presets.png)
+
+## Install on macOS
+
+BabaPic requires macOS 13 or later and a Mac with Apple silicon (M1 or newer). Open the downloaded DMG and drag BabaPic into Applications.
+
+BabaPic Free processes up to 30 images a day. BabaPic Pro is a one-time purchase and unlocks unlimited processing, multiple output sets, and folder watching.
+
+[Download BabaPic](https://www.babapic.cc/downloads/BabaPic.dmg) · [Release notes](https://www.babapic.cc/releases/)
