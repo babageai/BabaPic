@@ -6,7 +6,11 @@
 
 BabaPic is a native macOS app for preparing photos, website images, and product shots in batches. Drop in a set of images to compress, convert, resize, and rename them in one pass. Processing runs on your Mac and works offline.
 
-![BabaPic's batch processing window with Finder beside it](screenshots/batch-processing.jpg)
+## Product demo
+
+[![Watch the English demo showing four WebP sizes from one photo](screenshots/demo-en.jpg)](https://att.babapic.cc/assets/video/BabaPic-Promo-EN.mp4)
+
+[Watch the English demo (1:20)](https://att.babapic.cc/assets/video/BabaPic-Promo-EN.mp4)
 
 ## Features
 

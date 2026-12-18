@@ -6,7 +6,11 @@
 
 BabaPic 是一款原生 macOS 应用，适合批量处理照片、网站配图和商品图。把一组图片拖入应用，就能一次完成压缩、格式转换、尺寸调整和重命名。处理过程在 Mac 本机完成，支持离线使用。
 
-![BabaPic 批量处理窗口与访达窗口](screenshots/batch-processing.jpg)
+## 产品演示
+
+[![观看简体中文演示：一张原图导出四种 WebP 尺寸](screenshots/demo-cn.jpg)](https://att.babapic.cc/assets/video/BabaPic-Promo-CN.mp4)
+
+[观看简体中文演示（1 分 20 秒）](https://att.babapic.cc/assets/video/BabaPic-Promo-CN.mp4)
 
 ## 主要功能
 
