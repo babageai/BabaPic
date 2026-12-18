@@ -19,6 +19,8 @@ BabaPic is a native macOS app for preparing photos, website images, and product 
 - **Reusable export presets** — Save format, dimensions, quality, and file naming. With Pro, generate several formats and sizes from the same source image in one run.
 - **Quick workflows** — Use the menu bar window or clipboard compression for quick jobs. Pro can also watch folders and process new images automatically.
 
+![BabaPic batch results showing the original and compressed file sizes](screenshots/batch-results-en.png)
+
 ![Export presets for generating WebP images at multiple widths](screenshots/export-presets.png)
 
 ## Install on macOS
