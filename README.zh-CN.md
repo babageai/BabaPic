@@ -25,7 +25,17 @@ BabaPic 是一款原生 macOS 应用，适合批量处理照片、网站配图�
 
 ## 安装要求
 
-需要搭载 Apple 芯片（M1 或更新型号）且运行 macOS 13 或更高版本的 Mac。打开下载的 DMG，将 BabaPic 拖入「应用程序」文件夹。
+需要搭载 Apple 芯片（M1 或更新型号）且运行 macOS 13 或更高版本的 Mac。
+
+**Homebrew**
+
+```sh
+brew install --cask babageai/tap/babapic
+```
+
+**DMG**
+
+打开下载的 DMG，将 BabaPic 拖入「应用程序」文件夹。
 
 免费版每天可处理 30 张图片。BabaPic Pro 一次付费，支持不限量处理、多套输出和文件夹监控。
 

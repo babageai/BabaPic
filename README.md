@@ -25,7 +25,17 @@ BabaPic is a native macOS app for preparing photos, website images, and product 
 
 ## Install on macOS
 
-BabaPic requires macOS 13 or later and a Mac with Apple silicon (M1 or newer). Open the downloaded DMG and drag BabaPic into Applications.
+BabaPic requires macOS 13 or later and a Mac with Apple silicon (M1 or newer).
+
+**Homebrew**
+
+```sh
+brew install --cask babageai/tap/babapic
+```
+
+**DMG**
+
+Open the downloaded DMG and drag BabaPic into Applications.
 
 BabaPic Free processes up to 30 images a day. BabaPic Pro is a one-time purchase and unlocks unlimited processing, multiple output sets, and folder watching.
 
